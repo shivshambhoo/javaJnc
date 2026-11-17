@@ -1,4 +1,13 @@
 public class loop {
+
+      int id;
+      String name;
+
+      loop(){
+        System.out.println("Constructor called");
+        System.out.println("Id: "+id);
+        System.out.println("Name: "+name);  
+      }
     //  public  int add (int a, int b){
     //     return a+b;
     //  }
@@ -41,13 +50,13 @@ public class loop {
 
     // method overloading
 
-    static  int add(int a, int b){
-        return a+b;
-    }
+    // static  int add(int a, int b){
+    //     return a+b;
+    // }
 
-    static int add(int a, int b, int c){
-        return a+b+c;
-    }
+    // static int add(int a, int b, int c){
+    //     return a+b+c;
+    // }
     public static void main(String[] args) {
 
         // loop obj = new loop();
@@ -67,10 +76,14 @@ public class loop {
 
         // obj.addWithParameterNoReturn(20, 30);
 
-      int result =  add(10,20);
-      System.out.println(result);
-      int result1 =  add(10,20, 40);
-      System.out.println(result1);
+    //   int result =  add(10,20);
+    //   System.out.println(result);
+    //   int result1 =  add(10,20, 40);
+    //   System.out.println(result1);
+
+   loop obj = new loop();
+   System.out.println("Object created"+ obj);
+
     }
 }
 
