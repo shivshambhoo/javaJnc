@@ -33,8 +33,8 @@
 //     }  
 // }
 
+import java.util.Scanner;
 
-import java.util.*;
 public class Main {
     public static void main(String[] args) {
 
@@ -66,21 +66,20 @@ public class Main {
         //     System.out.println(arr[i]);
         // }
 
+
         Scanner sc = new Scanner(System.in);
-        int size = sc.nextInt(); 
+        int size = sc.nextInt();
 
         int arr[] = new int[size];
 
-        // taking input from user
         for(int i=0; i<size; i++){
             arr[i] = sc.nextInt();
         }
 
-        // printing the array elements
-        System.out.print("Array elements are: " );
-        for(int i=0; i<size; i++){
+        for(int i= 0; i<size; i++){
             System.out.print(arr[i]+" ");
-        }        
+        }
+       
     }  
 }
 
