@@ -67,19 +67,37 @@ public class Main {
         // }
 
 
-        Scanner sc = new Scanner(System.in);
-        int size = sc.nextInt();
+        // Scanner sc = new Scanner(System.in);
+        // int size = sc.nextInt();
 
-        int arr[] = new int[size];
+        // int arr[] = new int[size];
 
-        for(int i=0; i<size; i++){
-            arr[i] = sc.nextInt();
-        }
+        // for(int i=0; i<size; i++){
+        //     arr[i] = sc.nextInt();
+        // }
 
-        for(int i= 0; i<size; i++){
-            System.out.print(arr[i]+" ");
-        }
-       
+        // for(int i= 0; i<size; i++){
+        //     System.out.print(arr[i]+" ");
+        // }
+
+
+        // int size = 7;
+        // int [][]arr = new int[size][size];
+        // arr[0][0] = 90;
+        // arr[0][1] = 70;
+        // arr[0][2] = 80;
+        // arr[1][0]=60;
+        // System.out.println(arr[0][0]);
+
+        // int arr [][] = {{90,80,70}, {50,40,30}, {20,10,100}};
+        // // System.out.println(arr[2][2]);
+
+        // for(int row = 0; row<3; row++){
+        //     for(int col =0; col<3; col++){
+        //         System.out.print(arr[row][col]+" ");
+        //     }
+        //     System.out.println();
+        // }
     }  
 }
 

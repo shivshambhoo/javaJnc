@@ -21,6 +21,8 @@ public class Exceptionss{
         e.printStackTrace();
 
        }
+
+    level1();   
         
         // int [] numerator = {4, 8, 12, 16, 20};
         // int [] denominator = {2, 4, 0, 8, 10};
