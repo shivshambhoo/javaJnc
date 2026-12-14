@@ -98,6 +98,16 @@ public class Main {
         //     }
         //     System.out.println();
         // }
+
+
+
+        int a=9;
+        int b=10;
+        System.out.println(a+b);
+
+        a=8;
+        b=7;
+        System.out.println(a+b);
     }  
 }
 
