@@ -11,7 +11,7 @@ public class Demoo {
         list.add(70);
         list.add(null);
         list.set(4, 100);
-        // System.out.println(list.contains(80));
+    // System.out.println(list.contains(80));
     //     list.get(1);
     //      System.out.println(list.get(1));
     //     list.remove(1);
