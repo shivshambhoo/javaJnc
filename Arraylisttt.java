@@ -4,7 +4,7 @@ import java.util.Collections;
 
 public class Arraylisttt {
     public static void main(String[] args) {
-        // int marks[] = new int[5];
+        // int marks[] = new int[5]; // fixed size arrays 
         // marks[5] =90;
 
         ArrayList<Integer>  list = new ArrayList<>(1000);
@@ -45,6 +45,5 @@ public class Arraylisttt {
         for(int it: list){
             System.out.print(it+" ");
         }
-
     }
 }
