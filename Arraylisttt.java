@@ -6,7 +6,6 @@ public class Arraylisttt {
     public static void main(String[] args) {
         // int marks[] = new int[5]; // fixed size arrays 
         // marks[5] =90;
-
         ArrayList<Integer>  list = new ArrayList<>(1000);
         list.add(90);
         list.add(60);
